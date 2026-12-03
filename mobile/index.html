@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мобильное приложение для командировок – кейс · Настя, продуктовый дизайнер</title>
+  <meta name="description" content="Кейс: мобильное приложение сервиса командировок для iOS и Android – чек-аут, поездка на несколько человек, согласование, список и создание командировки.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Мобильное приложение для командировок">
+  <meta property="og:description" content="Кейс продуктового дизайнера: приложение сервиса командировок для iOS и Android.">
+  <meta property="og:image" content="../assets/img/mobile/cover.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/common/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/common/favicon-180.png">
+  <link rel="preload" href="../assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>document.documentElement.classList.add("js");setTimeout(function(){var h=document.documentElement;if(!h.classList.contains("js-ready"))h.classList.add("js-fallback")},3000);</script>
+</head>
+<body data-root="../">
+
+  <!-- ===== Обложка ===== -->
+  <section class="cover theme-blue">
+    <header class="header">
+      <nav class="nav" aria-label="Разделы">
+        <a class="nav__item" href="../index.html#cases" aria-current="page">Кейсы</a>
+        <a class="nav__item" href="../index.html#about">Обо мне</a>
+        <a class="nav__item" href="../index.html#contacts">Контакты</a>
+      </nav>
+    </header>
+    <div class="container cover__content">
+      <a class="back" href="../index.html#cases" data-reveal style="--i:0"><span>←</span> Все кейсы</a>
+      <ul class="tags" data-reveal style="--i:1">
+        <li class="tag">B2B</li><li class="tag">Travel-tech</li><li class="tag">iOS и Android</li>
+      </ul>
+      <div class="cover__heading">
+        <h1 class="t-display">
+          <span class="intro-line" style="--i:0"><span>Мобильное приложение</span></span>
+          <span class="intro-line" style="--i:1"><span>для командировок</span></span>
+        </h1>
+        <p class="t-lead" data-reveal style="--i:3">Спроектировала мобильное приложение сервиса командировок для iOS и Android. Оформляют поездки в веб-версии, а в приложении путешественник проверяет вылет, статус согласования и брони. Сценарии веба я адаптировала под телефон так, чтобы главное было видно без лишних действий.</p>
+      </div>
+      <div class="facts" data-reveal style="--i:4">
+        <div class="fact"><span class="fact__value">Продуктовый дизайнер</span><span class="fact__caption">единственный дизайнер приложения</span></div>
+        <span class="facts__divider" aria-hidden="true"></span>
+        <div class="fact"><span class="fact__value">iOS и Android</span><span class="fact__caption">одно приложение на React</span></div>
+        <span class="facts__divider" aria-hidden="true"></span>
+        <div class="fact"><span class="fact__value">Запущено</span><span class="fact__caption">статус</span></div>
+      </div>
+    </div>
+    <div class="cover__image" data-reveal="zoom" style="--i:5">
+      <img src="../assets/img/mobile/cover.jpg" width="1440" height="794" alt="Четыре экрана приложения: список командировок, новая командировка, поиск авиабилетов, оформление">
+    </div>
+  </section>
+
+  <main>
+    <!-- ===== 01 · Контекст ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading heading--wide" data-reveal>
+          <p class="t-overline heading__eyebrow">01 · Контекст</p>
+          <h2 class="t-h2">Веб – для оформления, приложение – для проверки в дороге</h2>
+        </div>
+        <div class="t-lead lead-text" data-reveal>
+          <p>Сервис помогает компаниям отправлять сотрудников в командировки: собрать поездку, купить билеты и отель, согласовать, оформить документы. Основная работа – в веб-версии, там поездки оформляют агенты и координаторы. В приложение заходят путешественники: проверить время вылета, статус согласования или брони.</p>
+          <p>Я была единственным дизайнером приложения и работала с продактом, аналитиком и разработчиком. Приложение кроссплатформенное, на React, поэтому компоненты сознательно одинаковые на iOS и Android.</p>
+          <p>Сроки были сжатые, а мобильной дизайн-системы не было – только устаревшая библиотека компонентов веба. Кнопки, поля и чекбоксы брала из него, а карточки услуг и командировок и bottom sheet проектировала под телефон заново.</p>
+        </div>
+        <div class="row cols-3" data-stagger>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Главное – сразу</p><p class="t-body">Путешественник открывает приложение, чтобы что-то проверить, поэтому время, маршрут и статус видны прямо на карточке.</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Короткие формы</p><p class="t-body">Длинные формы веба разбиты на шаги, второстепенное открывается в bottom sheet. На экране только поля текущего шага.</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Сложное – в вебе</p><p class="t-body">Функции координатора и подписание ЭЦП остались в вебе: это работа за компьютером. Документы в приложении можно сформировать и скачать.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 02 · Чек-аут ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading heading--wide" data-reveal>
+          <p class="t-overline heading__eyebrow">02 · Ключевое решение</p>
+          <h2 class="t-h2">Чек-аут: сумма и кнопка всегда на экране</h2>
+        </div>
+        <p class="t-lead" data-reveal>В вебе чек-аут занимает две колонки: слева форма с данными путешественника, справа панель с услугой, суммой и кнопкой. На телефоне колонки встают друг под другом, и важно было не потерять из виду ни услугу, ни сумму. Решение нашли со второй итерации.</p>
+        <div class="row" style="grid-template-columns:628fr 302fr 302fr" data-stagger>
+          <figure class="figure" data-reveal>
+            <img class="shot" src="../assets/img/mobile/web.jpg" width="628" height="552" alt="Чек-аут в вебе: две колонки" loading="lazy">
+            <figcaption class="caption"><p class="t-label">В вебе</p><p class="t-body-s">Две колонки: слева – данные путешественника, справа – услуга, сумма и кнопка. На широком экране всё видно одновременно.</p></figcaption>
+          </figure>
+          <figure class="figure" data-reveal>
+            <img class="shot shot--phone" src="../assets/img/mobile/first.jpg" width="302" height="552" alt="Первый вариант мобильного чек-аута" loading="lazy">
+            <figcaption class="caption"><p class="t-label">Первый вариант</p><p class="t-body-s">Сумма и согласие с тарифом – в карточке услуги, как в вебе, внизу – только «Продолжить». При прокрутке формы сумма уходит за экран, и пользователь нажимает кнопку, не видя итога.</p></figcaption>
+          </figure>
+          <figure class="figure" data-reveal>
+            <img class="shot shot--phone" src="../assets/img/mobile/final.jpg" width="302" height="552" alt="Итоговый вариант мобильного чек-аута" loading="lazy">
+            <figcaption class="caption"><p class="t-label">Итоговый вариант</p><p class="t-body-s">Сумма, согласие с тарифом и кнопка – в закреплённой нижней панели. Карточка услуги – сверху, форма – под ней.</p></figcaption>
+          </figure>
+        </div>
+        <div class="split" style="--a:614fr;--b:626fr">
+          <img class="shot" data-reveal="zoom" src="../assets/img/mobile/checkout.jpg" width="614" height="632" alt="Чек-аут отеля и расшифровка суммы в bottom sheet" loading="lazy">
+          <div class="features" data-stagger>
+            <div class="feature" data-reveal><h3 class="t-h4">Подробности – по нажатию</h3><p class="t-body">Правила тарифа и ограничения открываются в bottom sheet и не удлиняют форму.</p></div>
+            <div class="feature" data-reveal><h3 class="t-h4">Только нужные поля</h3><p class="t-body">Если в профиле один телефон, выбирать его не нужно. Дополнительные данные запрашиваем, только если их требует компания.</p></div>
+            <div class="feature" data-reveal><h3 class="t-h4">Сумма с расшифровкой</h3><p class="t-body">По нажатию на значок рядом с суммой открывается bottom sheet с расшифровкой: тариф и сборы.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03 · Поездка и согласование ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading heading--wide" data-reveal>
+          <p class="t-overline heading__eyebrow">03 · Поездка и согласование</p>
+          <h2 class="t-h2">Поездка на несколько человек и согласование</h2>
+        </div>
+        <div class="stack gap-24">
+          <h3 class="t-h3" data-reveal>Поездка объединяет командировки</h3>
+          <div class="split" style="--a:893fr;--b:347fr">
+            <img class="shot" data-reveal="zoom" src="../assets/img/mobile/trip.jpg" width="893" height="632" alt="Создание поездки на несколько путешественников" loading="lazy">
+            <div class="features" data-stagger>
+              <div class="feature" data-reveal><h4 class="t-h4">Одна форма на всех</h4><p class="t-body">Город и даты указывают один раз, затем добавляют путешественников. У каждого свой город отправления и способ оплаты.</p></div>
+              <div class="feature" data-reveal><h4 class="t-h4">Поездка и командировки</h4><p class="t-body">Если у путешественников совпадают даты и направление, их командировки объединяются в поездку. Услуги и расходы у каждого свои.</p></div>
+              <div class="feature" data-reveal><h4 class="t-h4">Переключение между людьми</h4><p class="t-body">Путешественники перечислены вверху поездки, нажатие открывает командировку конкретного человека. После отправки на согласование приложение само переходит к следующему.</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="stack gap-24">
+          <h3 class="t-h3" data-reveal>Согласование факта поездки</h3>
+          <div class="split" style="--a:893fr;--b:347fr">
+            <img class="shot" data-reveal="zoom" src="../assets/img/mobile/approval.jpg" width="893" height="709" alt="Этапы согласования и история запросов" loading="lazy">
+            <div class="features" data-stagger>
+              <div class="feature" data-reveal><h4 class="t-h4">Этапы и согласующие заранее</h4><p class="t-body">Перед отправкой видны этапы и согласующие на каждом: где-то достаточно одного согласия, где-то нужны все. Для согласующих можно оставить комментарий.</p></div>
+              <div class="feature" data-reveal><h4 class="t-h4">Где сейчас согласование</h4><p class="t-body">Видно, кто и когда уже согласовал и на каком этапе заявка сейчас. Если согласование затянулось, понятно, к кому обратиться, а обсудить можно в чате.</p></div>
+              <div class="feature" data-reveal><h4 class="t-h4">История согласований</h4><p class="t-body">Запросы по командировке, её изменениям и услугам собраны в одном списке со статусами.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 04 · Ещё сценарии ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading" data-reveal>
+          <p class="t-overline heading__eyebrow">04 · Ещё сценарии</p>
+          <h2 class="t-h2">Список и создание командировки</h2>
+        </div>
+        <figure class="figure" data-reveal>
+          <img class="shot" src="../assets/img/mobile/list.jpg" width="1280" height="559" alt="Список командировок: таблица в вебе и карточки поездок в приложении" loading="lazy">
+          <figcaption class="caption"><p class="t-label">Список: таблица в вебе – карточки поездок в приложении</p><p class="t-body-s">В вебе каждая командировка – строка таблицы на пять колонок. В приложении командировки собраны в карточки поездок: маршрут и даты сверху, внутри – путешественники со статусами. Список читается без горизонтальной прокрутки.</p></figcaption>
+        </figure>
+        <div class="split" style="--a:893fr;--b:347fr">
+          <img class="shot" data-reveal="zoom" src="../assets/img/mobile/create.jpg" width="893" height="632" alt="Создание командировки в три шага" loading="lazy">
+          <div class="caption" data-reveal><p class="t-label">Командировка за три шага</p><p class="t-body-s">Длинная форма веба разбита на три шага: маршрут и путешественник, дополнительные данные, расходы. Со второго шага сверху – карточка командировки: номер, маршрут и даты перед глазами.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 05 · Пограничные состояния ===== -->
+    <section class="section">
+      <div class="decor" aria-hidden="true"><div class="decor__art"><img class="scribble" src="../assets/img/common/scribble-section.svg" alt="" style="left:-96px;top:-10px;transform:rotate(28.67deg)"></div></div>
+      <div class="container">
+        <div class="heading" data-reveal>
+          <p class="t-overline heading__eyebrow">05 · Пограничные состояния</p>
+          <h2 class="t-h2">Когда что-то пошло не так</h2>
+        </div>
+        <p class="t-lead" data-reveal>Командировку оформляют несколько человек, а услуги зависят от поставщиков и правил компании. Приложение предупреждает о рисках до того, как они станут лишними расходами.</p>
+        <div class="row cols-4" data-stagger>
+          <figure class="figure" data-reveal><img class="shot shot--phone" src="../assets/img/mobile/state-duplicate.jpg" width="302" height="559" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Услуга уже есть в командировке</p><p class="t-body-s">Приложение предупреждает о двойном бронировании и даёт ссылки на совпадающие услуги. Продолжить или отменить – решает пользователь.</p></figcaption></figure>
+          <figure class="figure" data-reveal><img class="shot shot--phone" src="../assets/img/mobile/state-incomplete.jpg" width="302" height="559" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Не хватает обязательных услуг</p><p class="t-body-s">Если компания требует билеты, отель и трансфер, а чего-то нет, оформить можно, только указав причину отказа.</p></figcaption></figure>
+          <figure class="figure" data-reveal><img class="shot shot--phone" src="../assets/img/mobile/state-cancel.jpg" width="302" height="559" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Отмена услуги</p><p class="t-body-s">До запроса видно, сколько стоит отмена и какая сумма вернётся. Сроки штрафов – прямо в bottom sheet.</p></figcaption></figure>
+          <figure class="figure" data-reveal><img class="shot shot--phone" src="../assets/img/mobile/state-transfer.jpg" width="302" height="559" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Общий трансфер</p><p class="t-body-s">Если трансфер общий с коллегами, при отмене можно выбрать: отменить только свою поездку или весь заказ.</p></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 06 · Итоги ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading" data-reveal>
+          <p class="t-overline heading__eyebrow">06 · Итоги</p>
+          <h2 class="t-h2">Результат</h2>
+        </div>
+        <div class="row cols-2" data-stagger>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Приложение запущено</p><p class="t-body">В приложении можно собрать командировку и поездку на несколько человек, купить билеты, отель и трансфер, отправить поездку на согласование. Для разработки я описала все состояния экранов.</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Карточки из приложения перешли в адаптивы</p><p class="t-body">Мобильную версию сайта раньше собирали из десктопных блоков, и на телефоне она была перегружена. Теперь в ней карточки услуг и командировок из приложения.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Следующий кейс ===== -->
+  <footer class="blue-end theme-blue">
+    <div class="decor" aria-hidden="true">
+      <div class="decor__art"><img class="blue-end__cat" src="../assets/img/common/cat.png" width="315" height="217" alt="" loading="lazy"></div>
+    </div>
+    <div class="container">
+      <p class="t-overline" data-reveal>Следующий кейс</p>
+      <a class="t-display" href="../documents/index.html" data-reveal style="--i:1">Документы и ЭЦП<br>для командировок</a>
+      <a class="btn" href="../documents/index.html" data-reveal style="--i:2">Смотреть кейс
+        <svg class="icon-right" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <div class="footer" data-reveal="fade" style="--i:3">
+        <div class="contacts">
+          <a class="contact" data-link="telegram" href="https://t.me/prksbls"><span class="contact__label">Telegram</span><span class="contact__value">@prksbls</span></a>
+        </div>
+        <p class="footer__note">© 2026 · Данные в макетах изменены по NDA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поиск авиабилетов для тревел-агентов – кейс · Настя, продуктовый дизайнер</title>
+  <meta name="description" content="Кейс: поиск и выдача авиабилетов с нуля в B2B-платформе для тревел-агентов – предфильтры, записная книжка путешественников, расписание прямых рейсов.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Поиск авиабилетов для тревел-агентов">
+  <meta property="og:description" content="Кейс продуктового дизайнера: поиск и выдача авиабилетов для тревел-агентов.">
+  <meta property="og:image" content="../assets/img/avia/cover.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/common/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/common/favicon-180.png">
+  <link rel="preload" href="../assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>document.documentElement.classList.add("js");setTimeout(function(){var h=document.documentElement;if(!h.classList.contains("js-ready"))h.classList.add("js-fallback")},3000);</script>
+</head>
+<body data-root="../">
+
+  <!-- ===== Обложка ===== -->
+  <section class="cover theme-blue">
+    <header class="header">
+      <nav class="nav" aria-label="Разделы">
+        <a class="nav__item" href="../index.html#cases" aria-current="page">Кейсы</a>
+        <a class="nav__item" href="../index.html#about">Обо мне</a>
+        <a class="nav__item" href="../index.html#contacts">Контакты</a>
+      </nav>
+    </header>
+    <div class="container cover__content">
+      <a class="back" href="../index.html#cases" data-reveal style="--i:0"><span>←</span> Все кейсы</a>
+      <ul class="tags" data-reveal style="--i:1">
+        <li class="tag">B2B</li><li class="tag">Travel-tech</li><li class="tag">Desktop web</li>
+      </ul>
+      <div class="cover__heading">
+        <h1 class="t-display">
+          <span class="intro-line" style="--i:0"><span>Поиск авиабилетов</span></span>
+          <span class="intro-line" style="--i:1"><span>для тревел-агентов</span></span>
+        </h1>
+        <p class="t-lead" data-reveal style="--i:3">С нуля спроектировала поиск и выдачу авиабилетов в B2B-платформе, где тревел-агенты подбирают и бронируют поездки для своих клиентов.</p>
+      </div>
+      <div class="facts" data-reveal style="--i:4">
+        <div class="fact"><span class="fact__value">Продуктовый дизайнер</span><span class="fact__caption">роль · единственный дизайнер раздела</span></div>
+        <span class="facts__divider" aria-hidden="true"></span>
+        <div class="fact"><span class="fact__value">Продакт, аналитика, разработка</span><span class="fact__caption">команда</span></div>
+        <span class="facts__divider" aria-hidden="true"></span>
+        <div class="fact"><span class="fact__value">Desktop · 1200–1920</span><span class="fact__caption">платформа</span></div>
+        <span class="facts__divider" aria-hidden="true"></span>
+        <div class="fact"><span class="fact__value">Запуск</span><span class="fact__caption">статус продукта</span></div>
+      </div>
+    </div>
+    <div class="cover__image" data-reveal="zoom" style="--i:5">
+      <img src="../assets/img/avia/cover.jpg" width="1440" height="792" alt="Выдача авиабилетов: фильтры, расписание прямых рейсов по авиакомпаниям">
+    </div>
+  </section>
+
+  <main>
+    <!-- ===== 01 · Контекст и задача ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading heading--wide" data-reveal>
+          <p class="t-overline heading__eyebrow">01 · Контекст и задача</p>
+          <h2 class="t-h2">Быстро, как в профессиональных системах, – но понятнее</h2>
+        </div>
+        <div class="t-lead lead-text" data-reveal>
+          <p>Платформа – B2B-сервис для тревел-агентов, которые зарабатывают на продаже поездок: перелётов, отелей, отпусков. Поиск авиабилетов – ядро их ежедневной работы, и от скорости и точности выдачи напрямую зависят продажи.</p>
+          <p>Агенты привыкли к профессиональным системам бронирования вроде Sirena Travel и Amadeus и работают в них быстро: по кодам городов и аэропортов, почти по памяти. Новый интерфейс должен был сохранить эту скорость и при этом стать понятнее.</p>
+        </div>
+        <div class="row cols-3" data-stagger>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Пользователи</p><p class="t-body">Тревел-агенты, которые ищут и бронируют поездки для своих клиентов</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Задача</p><p class="t-body">С нуля спроектировать поиск и выдачу авиабилетов: от формы поиска до фильтров и пограничных состояний</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Перспектива</p><p class="t-body">Сначала – агенты внутри компании, затем выход на рынок, чтобы платформой могли пользоваться любые агенты</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 02 · Исследование ===== -->
+    <section class="section">
+      <div class="decor" aria-hidden="true"><div class="decor__art"><img class="scribble" src="../assets/img/common/scribble-section.svg" alt="" style="left:-692px;top:293px;transform:rotate(-23.55deg)"></div></div>
+      <div class="container">
+        <div class="heading heading--wide" data-reveal>
+          <p class="t-overline heading__eyebrow">02 · Исследование</p>
+          <h2 class="t-h2">Начали с того, как агенты работают на самом деле</h2>
+        </div>
+        <p class="t-lead" data-reveal>Я была единственным дизайнером на поиске авиа и работала вместе с продактом, бизнес- и системными аналитиками, разработкой. Начали с интервью с агентами внутри компании: как они ищут билеты в Sirena Travel и Amadeus – от ввода названий и кодов до работы с выдачей, – и какими фильтрами пользуются чаще всего.</p>
+        <div class="row cols-3" data-stagger>
+          <div class="insight" data-reveal>
+            <div class="insight__top"><p class="t-overline insight__label">Инсайт</p><p class="t-h4">Агенты ищут по кодам: IATA-коды городов и аэропортов они знают наизусть</p></div>
+            <p class="t-overline insight__solution-label">→ Решение</p>
+            <p class="t-body insight__solution">Поля «Откуда» и «Куда» ищут и по названию, и по коду города или аэропорта</p>
+          </div>
+          <div class="insight" data-reveal>
+            <div class="insight__top"><p class="t-overline insight__label">Инсайт</p><p class="t-h4">Почти в каждом поиске агенты ставят одни и те же фильтры</p></div>
+            <p class="t-overline insight__solution-label">→ Решение</p>
+            <p class="t-body insight__solution">Эти параметры вынесли в предфильтры – их можно задать ещё до поиска</p>
+          </div>
+          <div class="insight" data-reveal>
+            <div class="insight__top"><p class="t-overline insight__label">Гипотеза</p><p class="t-h4">Первыми платформой будут пользоваться наши агенты, а у них постоянный пул клиентов – сотрудники подключённых компаний</p></div>
+            <p class="t-overline insight__solution-label">→ Решение</p>
+            <p class="t-body insight__solution">Записная книжка путешественников: пассажиров не нужно вводить заново. Пригодится и другим агентам после выхода на рынок</p>
+          </div>
+        </div>
+        <img class="shot" data-reveal="zoom" src="../assets/img/avia/research.jpg" width="1280" height="487" alt="Один и тот же поиск по названию «Моск…» и по коду «MOW»" loading="lazy">
+      </div>
+    </section>
+
+    <!-- ===== 03 · Предфильтры ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading heading--wide" data-reveal>
+          <p class="t-overline heading__eyebrow">03 · Ключевое решение</p>
+          <h2 class="t-h2">Предфильтры: релевантная выдача с первого запроса</h2>
+        </div>
+        <img class="shot" data-reveal="zoom" src="../assets/img/avia/prefilters.jpg" width="1280" height="636" alt="Строка поиска с предфильтрами и её свёрнутый вид на выдаче" loading="lazy">
+        <div class="row cols-2" data-stagger>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Проблема</p><p class="t-body">Каждый запрос к поставщикам стоит денег, а слишком широкая выдача заставляет агента искать снова. Растёт look-to-book – число поисков на одно бронирование, и за его превышение компания платит поставщикам.</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Решение</p><p class="t-body">Агент задаёт параметры ещё до поиска: пересадки, авиакомпании, аэропорты, время вылета, возвратность тарифа. В выдачу попадает только то, что подходит клиенту.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 04 · Путешественники ===== -->
+    <section class="section">
+      <div class="decor" aria-hidden="true"><div class="decor__art"><img class="scribble" src="../assets/img/common/scribble-section.svg" alt="" style="left:-692px;top:293px;transform:rotate(-23.55deg)"></div></div>
+      <div class="container">
+        <div class="heading" data-reveal>
+          <p class="t-overline heading__eyebrow">04 · Путешественники</p>
+          <h2 class="t-h2">Записная книжка путешественников</h2>
+        </div>
+        <img class="shot" data-reveal="zoom" src="../assets/img/avia/travelers.jpg" width="1280" height="1080" alt="Записная книжка путешественников и подстановка пассажира в поиск" loading="lazy">
+        <div class="row cols-2">
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Как работает</p><p class="t-body">У каждого агента своя записная книжка путешественников, с которыми он уже работал. Человека можно найти по фамилии и сразу подставить в поиск.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 05 · Расписание ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading heading--wide" data-reveal>
+          <p class="t-overline heading__eyebrow">05 · Расписание</p>
+          <h2 class="t-h2">Расписание прямых рейсов на частых направлениях</h2>
+        </div>
+        <div class="split" style="--a:900fr;--b:340fr">
+          <img class="shot" data-reveal="zoom" src="../assets/img/avia/schedule.jpg" width="900" height="762" alt="Расписание прямых рейсов по авиакомпаниям" loading="lazy">
+          <div class="features" data-stagger>
+            <div class="feature" data-reveal><h3 class="t-h4">Всё расписание в одной строке</h3><p class="t-body">По строке на авиакомпанию: все времена вылета и минимальная цена. Если рейсов много, строка прокручивается.</p></div>
+            <div class="feature" data-reveal><h3 class="t-h4">Разница в цене у каждого слота</h3><p class="t-body">В раскрытой строке у каждого времени видно, насколько оно дороже или дешевле выбранного. По умолчанию выбран самый дешёвый.</p></div>
+            <div class="feature" data-reveal><h3 class="t-h4">Только когда есть выбор</h3><p class="t-body">Блок появляется, если есть хотя бы два прямых рейса разных авиакомпаний. Иначе рейс попадает в топ рейсов.</p></div>
+          </div>
+        </div>
+        <div class="row cols-2" data-stagger>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Проблема</p><p class="t-body">На частых направлениях вроде Москва – Санкт-Петербург десятки рейсов в день. Клиенту часто не важно, лететь в 8:00 или в 8:30, а цена и наличие мест у этих рейсов могут заметно отличаться.</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Решение</p><p class="t-body">Над выдачей – расписание прямых рейсов по авиакомпаниям. Похожий подход мы видели в других системах и адаптировали его под задачи агентов.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 06 · Выдача ===== -->
+    <section class="section">
+      <div class="decor" aria-hidden="true"><div class="decor__art"><img class="scribble" src="../assets/img/common/scribble-section.svg" alt="" style="left:-613px;top:419px;transform:rotate(-17.12deg)"></div></div>
+      <div class="container">
+        <div class="heading heading--wide" data-reveal>
+          <p class="t-overline heading__eyebrow">06 · Выдача</p>
+          <h2 class="t-h2">Выдача, в которой не нужно долго листать</h2>
+        </div>
+        <img class="shot" data-reveal="zoom" src="../assets/img/avia/serp.jpg" width="1280" height="980" alt="Выдача авиабилетов с фильтрами, топом рейсов и раскрытой карточкой тарифов" loading="lazy">
+        <div class="row cols-3" data-stagger style="gap:40px">
+          <div class="feature" data-reveal><h3 class="t-h4">Фильтры рядом с выдачей</h3><p class="t-body">Слева – сортировка, переключатели «Только с багажом» и «Только прямые» и 8 фильтров: от номера рейса до времени в пути.</p></div>
+          <div class="feature" data-reveal><h3 class="t-h4">Топ рейсов</h3><p class="t-body">Подборка лучших вариантов по соотношению цены и качества – быстрый ответ на запрос клиента.</p></div>
+          <div class="feature" data-reveal><h3 class="t-h4">Все тарифы в одной карточке</h3><p class="t-body">Раскрытая карточка показывает тарифы рейса рядом: багаж, обмен, возврат, места и разницу в цене с выбранным тарифом.</p></div>
+        </div>
+        <div class="split" style="--a:776fr;--b:464fr">
+          <img class="shot" data-reveal="zoom" src="../assets/img/avia/transfers.jpg" width="776" height="586" alt="Фильтр пунктов пересадок" loading="lazy">
+          <div class="feature" data-reveal><h3 class="t-h4">Пункты пересадок: добавить или исключить</h3><p class="t-body">Агент подбирает перелёт под конкретного клиента: может оставить рейсы только через нужные города или исключить неудобные – например, из-за транзитной визы. Пункты ищутся по названию, аэропорту или IATA-коду, а выбранные на предфильтрах идут первыми.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 07 · Правила тарифа ===== -->
+    <section class="section">
+      <div class="decor" aria-hidden="true"><div class="decor__art"><img class="scribble" src="../assets/img/common/scribble-section.svg" alt="" style="left:23px;top:-525px;transform:rotate(31.83deg)"></div></div>
+      <div class="container">
+        <div class="heading heading--wide" data-reveal>
+          <p class="t-overline heading__eyebrow">07 · Деталь</p>
+          <h2 class="t-h2">Правила тарифа: помочь прочитать то, что нельзя переписать</h2>
+        </div>
+        <p class="t-lead" data-reveal>Правила тарифа приходят от поставщика как есть: капсом, с кодами и английскими формулировками. Агенту нужно быстро понять, можно ли поменять или вернуть билет и сколько это стоит. На интервью агенты рассказали, что в других системах пользуются подсказкой по чтению правил, – поэтому рядом с правилами есть блок «Как читать правила» с расшифровкой частых формулировок.</p>
+        <img class="shot" data-reveal="zoom" src="../assets/img/avia/fare-rules.jpg" width="1280" height="759" alt="Правила тарифа с блоком «Как читать правила»" loading="lazy">
+      </div>
+    </section>
+
+    <!-- ===== 08 · Пограничные состояния ===== -->
+    <section class="section">
+      <div class="decor" aria-hidden="true"><div class="decor__art"><img class="scribble" src="../assets/img/common/scribble-section.svg" alt="" style="left:-96px;top:-10px;transform:rotate(28.67deg)"></div></div>
+      <div class="container">
+        <div class="heading" data-reveal>
+          <p class="t-overline heading__eyebrow">08 · Пограничные состояния</p>
+          <h2 class="t-h2">Что происходит, когда что-то идёт не так</h2>
+        </div>
+        <p class="t-lead" data-reveal>Поиск зависит от внешних поставщиков, поэтому для каждого сбоя есть понятное сообщение и следующий шаг: повторить запрос, обновить выдачу или изменить параметры поиска.</p>
+        <div class="grid-states">
+          <div class="row cols-2" data-stagger>
+            <figure class="figure" data-reveal><img class="shot shot--state" src="../assets/img/avia/state-empty.jpg" width="628" height="483" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Ничего не найдено</p><p class="t-body-s">Предлагаем изменить параметры и перезапустить поиск</p></figcaption></figure>
+            <figure class="figure" data-reveal><img class="shot shot--state" src="../assets/img/avia/state-error.jpg" width="628" height="483" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Ошибка поставщика</p><p class="t-body-s">Кнопка «Повторить запрос» прямо в сообщении</p></figcaption></figure>
+          </div>
+          <div class="row cols-2" data-stagger>
+            <figure class="figure" data-reveal><img class="shot shot--state" src="../assets/img/avia/state-stale.jpg" width="628" height="483" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Результаты устарели</p><p class="t-body-s">Цены могли измениться – предлагаем обновить поиск</p></figcaption></figure>
+            <figure class="figure" data-reveal><img class="shot shot--state" src="../assets/img/avia/state-timeout.jpg" width="628" height="483" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Тайм-аут поиска</p><p class="t-body-s">Поставщик не ответил вовремя – можно обновить поиск или вернуться позже</p></figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 09 · Итоги ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading" data-reveal>
+          <p class="t-overline heading__eyebrow">09 · Итоги</p>
+          <h2 class="t-h2">Что получилось</h2>
+        </div>
+        <div class="row cols-2" data-stagger>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Сделано</p><p class="t-body">Спроектировала весь сценарий поиска авиабилетов: форма и сложный маршрут, предфильтры, путешественники, расписание прямых рейсов, выдача, 8 фильтров и сортировка, ошибки и адаптив от 1200 до 1920 px.</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Статус</p><p class="t-body">Продукт готовится к запуску для агентов внутри компании, дальше – выход на рынок.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Следующий кейс ===== -->
+  <footer class="blue-end theme-blue">
+    <div class="decor" aria-hidden="true">
+      <div class="decor__art"><img class="blue-end__cat" src="../assets/img/common/cat.png" width="315" height="217" alt="" loading="lazy"></div>
+    </div>
+    <div class="container">
+      <p class="t-overline" data-reveal>Следующий кейс</p>
+      <a class="t-display" href="../mobile/index.html" data-reveal style="--i:1">Мобильное приложение<br>для командировок</a>
+      <a class="btn" href="../mobile/index.html" data-reveal style="--i:2">Смотреть кейс
+        <svg class="icon-right" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <div class="footer" data-reveal="fade" style="--i:3">
+        <div class="contacts">
+          <a class="contact" data-link="telegram" href="https://t.me/prksbls"><span class="contact__label">Telegram</span><span class="contact__value">@prksbls</span></a>
+        </div>
+        <p class="footer__note">© 2026 · Данные в макетах изменены по NDA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

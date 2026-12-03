@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Документы и ЭЦП для командировок – кейс · Настя, продуктовый дизайнер</title>
+  <meta name="description" content="Кейс: документооборот в платформе для командировок – документы из данных поездки, подписание ПЭП, УНЭП и УКЭП, очередь руководителя и машиночитаемые доверенности.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Документы и ЭЦП для командировок">
+  <meta property="og:description" content="Кейс продуктового дизайнера: документы из данных поездки и подписание прямо в сервисе.">
+  <meta property="og:image" content="../assets/img/documents/cover.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/common/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/common/favicon-180.png">
+  <link rel="preload" href="../assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>document.documentElement.classList.add("js");setTimeout(function(){var h=document.documentElement;if(!h.classList.contains("js-ready"))h.classList.add("js-fallback")},3000);</script>
+</head>
+<body data-root="../">
+
+  <!-- ===== Обложка ===== -->
+  <section class="cover theme-blue">
+    <header class="header">
+      <nav class="nav" aria-label="Разделы">
+        <a class="nav__item" href="../index.html#cases" aria-current="page">Кейсы</a>
+        <a class="nav__item" href="../index.html#about">Обо мне</a>
+        <a class="nav__item" href="../index.html#contacts">Контакты</a>
+      </nav>
+    </header>
+    <div class="container cover__content">
+      <a class="back" href="../index.html#cases" data-reveal style="--i:0"><span>←</span> Все кейсы</a>
+      <ul class="tags" data-reveal style="--i:1">
+        <li class="tag">B2B</li><li class="tag">Enterprise</li><li class="tag">Desktop web</li>
+      </ul>
+      <div class="cover__heading">
+        <h1 class="t-display">
+          <span class="intro-line" style="--i:0"><span>Документы и ЭЦП</span></span>
+          <span class="intro-line" style="--i:1"><span>для командировок</span></span>
+        </h1>
+        <p class="t-lead" data-reveal style="--i:3">Спроектировала документооборот в платформе для командировок: документы собираются из данных поездки, сотрудник и руководитель подписывают их в сервисе, а доверенность выпускается здесь же.</p>
+      </div>
+      <div class="facts" data-reveal style="--i:4">
+        <div class="fact"><span class="fact__value">Продуктовый дизайнер</span><span class="fact__caption">роль · единственный дизайнер раздела</span></div>
+        <span class="facts__divider" aria-hidden="true"></span>
+        <div class="fact"><span class="fact__value">Продакт, аналитики, разработка</span><span class="fact__caption">команда</span></div>
+        <span class="facts__divider" aria-hidden="true"></span>
+        <div class="fact"><span class="fact__value">Desktop web</span><span class="fact__caption">платформа</span></div>
+        <span class="facts__divider" aria-hidden="true"></span>
+        <div class="fact"><span class="fact__value">Пилот</span><span class="fact__caption">запущен для части клиентов</span></div>
+      </div>
+    </div>
+    <div class="cover__image" data-reveal="zoom" style="--i:5">
+      <img src="../assets/img/documents/cover.jpg" width="1440" height="792" alt="Очередь подписания документов: вкладки ПЭП, УНЭП и УКЭП, список документов со статусами">
+    </div>
+  </section>
+
+  <main>
+    <!-- ===== 01 · Контекст ===== -->
+    <section class="section">
+      <div class="decor" aria-hidden="true"><div class="decor__art"><img class="scribble" src="../assets/img/common/scribble-section.svg" alt="" style="left:-413px;top:239px;transform:rotate(-17.12deg)"></div></div>
+      <div class="container">
+        <div class="heading" data-reveal>
+          <p class="t-overline heading__eyebrow">01 · Контекст</p>
+          <h2 class="t-h2">Командировка уже в сервисе – значит, и документы по ней должны быть здесь</h2>
+        </div>
+        <div class="t-lead lead-text" data-reveal>
+          <p>Компании оформляют командировки в нашей платформе: билеты, отели, маршрут и данные сотрудника уже лежат в системе. А командировочные документы – приказ, служебное задание, авансовый отчёт – готовили отдельно: печатали и подписывали на бумаге или вручную заполняли в стороннем сервисе.</p>
+          <p>Сначала задача звучала просто: формировать документы из данных командировки. По ходу проекта крупный корпоративный клиент попросил большего – чтобы документы здесь же подписывали сотрудники и руководитель компании. Подписывать от имени компании может руководитель, а другие сотрудники – только по его машиночитаемой доверенности. Так один сервис вырос в связку из четырёх.</p>
+        </div>
+
+        <div class="stack gap-24" data-reveal>
+          <h3 class="t-h3">Термины, которые встретятся дальше:</h3>
+          <div class="row cols-5">
+            <div class="fact"><span class="fact__value">ЭЦП</span><span class="fact__caption">электронная подпись, общее название</span></div>
+            <div class="fact"><span class="fact__value">ПЭП</span><span class="fact__caption">простая подпись: подтверждение в сервисе</span></div>
+            <div class="fact"><span class="fact__value">УНЭП</span><span class="fact__caption">усиленная неквалифицированная подпись</span></div>
+            <div class="fact"><span class="fact__value">УКЭП</span><span class="fact__caption">усиленная квалифицированная подпись</span></div>
+            <div class="fact"><span class="fact__value">МЧД</span><span class="fact__caption">машиночитаемая доверенность</span></div>
+          </div>
+        </div>
+
+        <div class="row cols-3" data-stagger>
+          <div class="insight" data-reveal>
+            <div class="insight__top"><p class="t-overline insight__label">Проблема</p><p class="t-h4">Документы печатали или вручную переносили в сторонний сервис – хотя все данные уже есть в командировке</p></div>
+            <p class="t-overline insight__solution-label">→ Решение</p>
+            <p class="t-body insight__solution">Кнопка «Сформировать документы» собирает их из данных поездки</p>
+          </div>
+          <div class="insight" data-reveal>
+            <div class="insight__top"><p class="t-overline insight__label">Требование бизнеса</p><p class="t-h4">Корпоративному клиенту нужно подписание с юридической силой – и сотрудником, и руководителем</p></div>
+            <p class="t-overline insight__solution-label">→ Решение</p>
+            <p class="t-body insight__solution">Сотрудник подписывает документы ПЭП, УНЭП или УКЭП прямо в командировке, руководитель – в своей очереди</p>
+          </div>
+          <div class="insight" data-reveal>
+            <div class="insight__top"><p class="t-overline insight__label">Ограничение</p><p class="t-h4">Усиленной подписью от имени компании сотрудник может подписать только по доверенности</p></div>
+            <p class="t-overline insight__solution-label">→ Решение</p>
+            <p class="t-body insight__solution">Сотрудник создаёт машиночитаемую доверенность здесь же, руководитель её подписывает</p>
+          </div>
+        </div>
+
+        <div class="stack gap-24">
+          <h3 class="t-h3" data-reveal>Как рос проект</h3>
+          <div class="row cols-4" data-stagger>
+            <div class="step" data-reveal><p class="t-number step__num">01</p><p class="t-h4">Формирование</p><p class="t-body-s step__text">Исходная задача: собирать командировочные документы из данных поездки</p></div>
+            <div class="step" data-reveal><p class="t-number step__num">02</p><p class="t-h4">Подписание</p><p class="t-body-s step__text">Запрос корпоративного клиента: подписывать документы прямо в сервисе</p></div>
+            <div class="step" data-reveal><p class="t-number step__num">03</p><p class="t-h4">Доверенности</p><p class="t-body-s step__text">Подписывать от имени компании должен не только руководитель – нужна МЧД</p></div>
+            <div class="step" data-reveal><p class="t-number step__num">04</p><p class="t-h4">Очередь руководителя</p><p class="t-body-s step__text">Открывать каждую командировку неудобно – появилась общая очередь</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 02 · Документы сотрудника ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading heading--wide" data-reveal>
+          <p class="t-overline heading__eyebrow">02 · Ключевое решение</p>
+          <h2 class="t-h2">Документы сотрудника:<br>сформировать в один клик, подписать пачкой</h2>
+        </div>
+        <div class="split">
+          <img class="shot" data-reveal="zoom" src="../assets/img/documents/docs.jpg" width="840" height="820" alt="Документы в командировке, сгруппированные по типу подписи" loading="lazy">
+          <div class="features" data-stagger>
+            <div class="feature" data-reveal><h3 class="t-h4">Документы из данных поездки</h3><p class="t-body">«Сформировать документы» собирает приказ, служебное задание и остальное по данным командировки. Если чего-то не хватает, уточняем в короткой форме</p></div>
+            <div class="feature" data-reveal><h3 class="t-h4">Группы по типу подписи</h3><p class="t-body">ПЭП, УНЭП и УКЭП – отдельными блоками на одном экране. Сотрудник отмечает документы одного типа – внизу появляется панель действий для подписи</p></div>
+            <div class="feature" data-reveal><h3 class="t-h4">Статус в строке</h3><p class="t-body">Статус и кнопка скачивания – у каждого документа, все документы по командировке – одним архивом</p></div>
+          </div>
+        </div>
+        <div class="row cols-3" data-stagger>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Почему группы, а не вкладки</p><p class="t-body">Я предложила группы: документы и так лежат в командировке, рядом с вкладками корзины и заказов. Ещё один уровень вкладок запутал бы, а документов у сотрудника немного – группы сразу показывают, что и как подписывать</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Что после подписи</p><p class="t-body">Подписанный документ уходит вниз, в «Остальные документы», со статусом «На подписании» – пока его не подпишет руководитель. Наверху остаётся только то, что ждёт действий сотрудника</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Бухгалтерские документы</p><p class="t-body">Их тоже формируем у сотрудника – для отчётности. Но работают с ними не здесь: документы можно передать в другой наш сервис</p></div>
+        </div>
+        <figure class="figure" data-reveal>
+          <img class="shot" src="../assets/img/documents/on-signing.jpg" width="1280" height="204" alt="Строка документа со статусом «На подписании» и подсказкой" loading="lazy">
+          <figcaption class="t-label">Статус «На подписании»: документ ждёт подписи другого человека, чекбокс неактивен, а при наведении видно, чьей подписи ждём</figcaption>
+        </figure>
+        <div class="stack gap-24">
+          <h3 class="t-h3" data-reveal>Сертификат и доверенность</h3>
+          <p class="t-lead" data-reveal>Для усиленной подписи сотрудник выбирает сертификат, а затем – действующую доверенность, если подписывает от имени компании. Показываем все варианты: истёкшие и неподходящие подсвечиваем и не даём выбрать – так сразу видно, почему ими нельзя подписать.</p>
+          <img class="shot" data-reveal="zoom" src="../assets/img/documents/cert.jpg" width="1280" height="486" alt="Выбор сертификата и доверенности для подписи" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03 · Очередь руководителя ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading heading--wide" data-reveal>
+          <p class="t-overline heading__eyebrow">03 · Ключевое решение</p>
+          <h2 class="t-h2">Очередь подписания у руководителя:<br>документы всех сотрудников на одной странице</h2>
+        </div>
+        <div class="split">
+          <img class="shot" data-reveal="zoom" src="../assets/img/documents/queue.jpg" width="840" height="650" alt="Очередь подписания руководителя с вкладками по типу подписи" loading="lazy">
+          <div class="features" data-stagger>
+            <div class="feature" data-reveal><h3 class="t-h4">Вкладки по типу подписи</h3><p class="t-body">Документы идут со всей компании – в группах пришлось бы долго листать. Поэтому для руководителя я предложила, наоборот, вкладки, а точка показывает, где ждут документы</p></div>
+            <div class="feature" data-reveal><h3 class="t-h4">Контекст в строке</h3><p class="t-body">Номер командировки, маршрут, даты, цель поездки и сотрудник – без перехода на страницу командировки</p></div>
+            <div class="feature" data-reveal><h3 class="t-h4">Поиск и действия</h3><p class="t-body">Поиск по ФИО или номеру командировки, а посмотреть, подписать и скачать – из меню строки</p></div>
+          </div>
+        </div>
+        <div class="row cols-2" data-stagger>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Пакетное подписание</p><p class="t-body">Руководитель отмечает до 10 документов и подписывает их одним действием. Про лимит подсказываем прямо у чекбокса</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Зачем отдельная страница</p><p class="t-body">Без очереди руководителю пришлось бы открывать каждую командировку каждого сотрудника. Теперь всё в одном списке, а в конкретную командировку можно перейти по ссылке в строке</p></div>
+        </div>
+        <div class="stack gap-24">
+          <h3 class="t-h3" data-reveal>Результат подписания</h3>
+          <p class="t-lead" data-reveal>Итог подписания руководитель видит сразу – в уведомлении. Если подписать не удалось, выбор не сбрасывается: можно повторить, не отмечая документы заново.</p>
+          <img class="shot" data-reveal="zoom" src="../assets/img/documents/queue-result.jpg" width="1280" height="486" alt="Уведомления об успешном и неудачном подписании" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 04 · Доверенность ===== -->
+    <section class="section">
+      <div class="decor" aria-hidden="true"><div class="decor__art"><img class="scribble" src="../assets/img/common/scribble-section.svg" alt="" style="left:-413px;top:239px;transform:rotate(-17.12deg)"></div></div>
+      <div class="container">
+        <div class="heading" data-reveal>
+          <p class="t-overline heading__eyebrow">04 · Ключевое решение</p>
+          <h2 class="t-h2">Машиночитаемая доверенность: руководитель делегирует подпись</h2>
+        </div>
+        <div class="split">
+          <img class="shot" data-reveal="zoom" src="../assets/img/documents/poa.jpg" width="840" height="692" alt="Форма машиночитаемой доверенности в боковой панели" loading="lazy">
+          <div class="features" data-stagger>
+            <div class="feature" data-reveal><h3 class="t-h4">Форма в боковой панели</h3><p class="t-body">Три шага: «Кем выдана», «Кому выдана», «Выбор подписи». Реестр доверенностей остаётся под рукой</p></div>
+            <div class="feature" data-reveal><h3 class="t-h4">Данные подставляются сами</h3><p class="t-body">После выбора организации подтягиваются её реквизиты, после выбора сотрудника – его должность</p></div>
+            <div class="feature" data-reveal><h3 class="t-h4">Полномочия списком</h3><p class="t-body">Полномочия выбираются из списка, в одну доверенность можно добавить несколько</p></div>
+          </div>
+        </div>
+        <div class="row cols-2" data-stagger>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Зачем доверенности</p><p class="t-body">Руководитель не успеет сам подписывать всё за всех. МЧД передаёт работу с документами другим сотрудникам – они подписывают от имени компании</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Проверка на дубликаты</p><p class="t-body">Если такая доверенность уже есть, предупреждаем до выпуска, чтобы не плодить копии</p></div>
+        </div>
+        <div class="stack gap-24">
+          <h3 class="t-h3" data-reveal>Две роли – один реестр</h3>
+          <p class="t-lead" data-reveal>Сотрудник видит свои доверенности, создаёт новую и отправляет руководителю. Руководитель подписывает её или отклоняет – после подписи сотрудник может подписывать документы от имени компании.</p>
+          <img class="shot" data-reveal="zoom" src="../assets/img/documents/poa-roles.jpg" width="1280" height="486" alt="Реестр доверенностей глазами сотрудника и руководителя" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 05 · Как менялось решение ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading heading--wide" data-reveal>
+          <p class="t-overline heading__eyebrow">05 · Как менялось решение</p>
+          <h2 class="t-h2">Ограничения всплывали в процессе разработки</h2>
+        </div>
+        <p class="t-lead" data-reveal>В начале проекта команда сама плохо понимала, как устроены электронные подписи и доверенности. Ограничения КриптоПро, типов подписи и МЧД появлялись уже в ходе разработки – и я много раз дорабатывала макеты вслед за ними. Флоу подписания разросся в дерево проверок: есть ли подпись, установлен ли плагин, подходит ли сертификат и доверенность.</p>
+        <div class="row cols-3" data-stagger>
+          <div class="insight" data-reveal>
+            <div class="insight__top"><p class="t-overline insight__label">Было в первой версии</p><p class="t-h4">Одна кнопка – подписать все документы разом</p></div>
+            <p class="t-overline insight__solution-label">→ Стало</p>
+            <p class="t-body insight__solution">Подписание по группам: у ПЭП, УНЭП и УКЭП разный механизм, вместе их не подписать</p>
+          </div>
+          <div class="insight" data-reveal>
+            <div class="insight__top"><p class="t-overline insight__label">Было в первой версии</p><p class="t-h4">Очередь руководителя без ограничений на размер пачки</p></div>
+            <p class="t-overline insight__solution-label">→ Стало</p>
+            <p class="t-body insight__solution">Не больше 10 документов за раз</p>
+          </div>
+          <div class="insight" data-reveal>
+            <div class="insight__top"><p class="t-overline insight__label">Было в первой версии</p><p class="t-h4">Простой путь: сертификат есть, плагин стоит, доверенность подходит</p></div>
+            <p class="t-overline insight__solution-label">→ Стало</p>
+            <p class="t-body insight__solution">Отдельный экран на каждую развилку флоу – с объяснением, что делать дальше</p>
+          </div>
+        </div>
+        <figure class="figure" data-reveal>
+          <img class="shot" src="../assets/img/documents/flow.jpg" width="1280" height="493" alt="Фрагмент флоу подписания усиленной подписью" loading="lazy">
+          <figcaption class="t-label">Фрагмент флоу подписания усиленной подписью</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== 06 · Пограничные состояния ===== -->
+    <section class="section">
+      <div class="decor" aria-hidden="true"><div class="decor__art"><img class="scribble" src="../assets/img/common/scribble-section.svg" alt="" style="left:-413px;top:239px;transform:rotate(-17.12deg)"></div></div>
+      <div class="container">
+        <div class="heading" data-reveal>
+          <p class="t-overline heading__eyebrow">06 · Пограничные состояния</p>
+          <h2 class="t-h2">Что происходит, когда что-то идёт не так</h2>
+        </div>
+        <div class="grid-states">
+          <div class="row cols-2" data-stagger>
+            <figure class="figure" data-reveal><img class="shot shot--state" src="../assets/img/documents/state-plugin.jpg" width="628" height="411" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Плагин КриптоПро не установлен</p><p class="t-body-s">Объясняем, что без плагина усиленная подпись не работает, и предлагаем его установить</p></figcaption></figure>
+            <figure class="figure" data-reveal><img class="shot shot--state" src="../assets/img/documents/state-certs.jpg" width="628" height="411" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Нет подходящих сертификатов</p><p class="t-body-s">Подсказываем, что проверить: подключён ли носитель и установлена ли подпись на компьютере</p></figcaption></figure>
+          </div>
+          <div class="row cols-2" data-stagger>
+            <figure class="figure" data-reveal><img class="shot shot--state" src="../assets/img/documents/state-poa.jpg" width="628" height="411" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Нет подходящей доверенности</p><p class="t-body-s">Предлагаем сразу создать доверенность и отправить руководителю на подпись – не выходя из подписания</p></figcaption></figure>
+            <figure class="figure" data-reveal><img class="shot shot--state" src="../assets/img/documents/state-empty.jpg" width="628" height="411" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Нечего подписывать</p><p class="t-body-s">Пустая очередь – иллюстрация и короткое пояснение</p></figcaption></figure>
+          </div>
+          <div class="row cols-2" data-stagger>
+            <figure class="figure" data-reveal><img class="shot shot--state" src="../assets/img/documents/state-form-error.jpg" width="628" height="411" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Не удалось сформировать документы</p><p class="t-body-s">Тост об ошибке и список-информер прямо над документами: какие документы не сформировались и почему</p></figcaption></figure>
+            <figure class="figure" data-reveal><img class="shot shot--state" src="../assets/img/documents/state-signing.jpg" width="628" height="411" alt="" loading="lazy"><figcaption class="caption"><p class="t-label">Документы уже на подписании</p><p class="t-body-s">Сформировать новые нельзя, пока текущие на подписании электронной подписью, – объясняем это вместо молчаливой ошибки</p></figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 07 · Итоги ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="heading" data-reveal>
+          <p class="t-overline heading__eyebrow">07 · Итоги</p>
+          <h2 class="t-h2">Что получилось</h2>
+        </div>
+        <div class="row cols-3" data-stagger>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Сделано</p><p class="t-body">Спроектировала четыре связанных сервиса: документы из данных поездки, подписание ПЭП, УНЭП и УКЭП, очередь руководителя и машиночитаемые доверенности. Для каждого – все состояния и ошибки.</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Статус</p><p class="t-body">Сервисом уже пользуются корпоративные клиенты. Раньше документы распечатывали и подписывали на бумаге или вручную заполняли в стороннем сервисе. Теперь их формируют в один клик и подписывают в платформе.</p></div>
+          <div class="info-card" data-reveal><p class="t-label info-card__label">Что дальше</p><p class="t-body">Первые кандидаты на доработку – установка плагина, выбор сертификата и доверенности: в этих местах флоу больше всего развилок.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Следующий кейс ===== -->
+  <footer class="blue-end theme-blue">
+    <div class="decor" aria-hidden="true">
+      <div class="decor__art"><img class="blue-end__cat" src="../assets/img/common/cat.png" width="315" height="217" alt="" loading="lazy"></div>
+    </div>
+    <div class="container">
+      <p class="t-overline" data-reveal>Следующий кейс</p>
+      <a class="t-display" href="../hotels/index.html" data-reveal style="--i:1">Поиск отелей<br>для тревел-агентов</a>
+      <a class="btn" href="../hotels/index.html" data-reveal style="--i:2">Смотреть кейс
+        <svg class="icon-right" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <div class="footer" data-reveal="fade" style="--i:3">
+        <div class="contacts">
+          <a class="contact" data-link="telegram" href="https://t.me/prksbls"><span class="contact__label">Telegram</span><span class="contact__value">@prksbls</span></a>
+        </div>
+        <p class="footer__note">© 2026 · Данные в макетах изменены по NDA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
