@@ -343,7 +343,7 @@ ul { padding: 0; list-style: none; }
 }
 .case-card__cover { overflow: hidden; background: var(--surface); }
 .case-card__cover img { width: 100%; transition: transform 600ms var(--ease-out); }
-.case-card__info { display: flex; flex-direction: column; gap: 12px; padding: 32px; }
+.case-card__info { display: flex; flex-direction: column; gap: 8px; padding: 24px 24px 28px; }
 .case-card__meta { color: var(--accent); }
 .case-card__title { transition: color 200ms var(--ease-out); }
 .case-card__text { color: var(--text-secondary); }
