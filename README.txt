@@ -1,4 +1,4 @@
-ПОРТФОЛИО · КАК ЭТИМ ПОЛЬЗОВАТЬСЯ
+﻿ПОРТФОЛИО · КАК ЭТИМ ПОЛЬЗОВАТЬСЯ
 =================================
 
 Сайт – обычная папка с файлами. Ничего устанавливать не нужно.
@@ -12,6 +12,8 @@ documents/index.html    – кейс «Документы и ЭЦП»
 hotels/index.html       – кейс «Поиск отелей»
 avia/index.html         – кейс «Поиск авиабилетов»
 mobile/index.html       – кейс «Мобильное приложение»
+persons/index.html      – кейс «Онлайн-банк для предпринимателей»
+admin/index.html        – кейс «Кабинет преподавателя для онлайн-школы»
 404.html                – страница «Такой страницы нет»
 assets/css/style.css    – оформление
 assets/js/main.js       – анимации и ссылки
@@ -56,9 +58,10 @@ https://anastasiakhvorostova.github.io/#toggle-goatcounter
    Тип – Public. Нажмите Create repository.
 3. На странице репозитория нажмите «uploading an existing file».
 4. Откройте папку portfolio-site и перетащите в окно браузера всё её содержимое
-   (именно содержимое: index.html, папки assets, documents, hotels, avia, mobile,
+   (именно содержимое: index.html, папки assets, documents, hotels, avia, mobile, persons, admin,
    файлы 404.html и .nojekyll), а не саму папку.
-   Файлов меньше 100 – GitHub примет их за один раз.
+   GitHub за один раз принимает не больше 100 файлов. Если файлов больше,
+   загрузите в два приёма: сначала папку assets, потом всё остальное.
 5. Внизу нажмите Commit changes и подождите, пока файлы загрузятся.
 6. Settings → Pages → Build and deployment:
    Source – Deploy from a branch, Branch – main, папка – / (root) → Save.
