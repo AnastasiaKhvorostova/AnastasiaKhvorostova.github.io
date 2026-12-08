@@ -83,7 +83,7 @@ html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  min-width: 1024px;
+  min-width: 320px;
   font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: 18px;
   line-height: 1.55;
@@ -534,6 +534,179 @@ ul { padding: 0; list-style: none; }
   .cols-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 32px; }
   .section > .lore__body { grid-template-columns: minmax(0, 1fr) 360px; }
   .lore__pic { width: 360px; }
+}
+
+/* ---------- Планшет (768–1023) ---------- */
+@media (max-width: 1023px) {
+  :root { --pad: 32px; --section-top: 88px; }
+
+  .cols-3, .cols-4, .cols-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
+  .row.cols-3 > .case-card:last-child:nth-child(odd),
+  .row.cols-3 > .info-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .split { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .split > .features { align-self: start !important; max-width: none !important; }
+  .row[style*="grid-template-columns"] { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .row[style*="grid-template-columns"] > :first-child { grid-column: 1 / -1; }
+
+  /* главная: первый экран в одну колонку */
+  .hero { min-height: 0; }
+  .hero__body { grid-template-columns: minmax(0, 1fr); gap: 48px; min-height: 0; padding-top: 40px; padding-bottom: 72px; }
+  .hero__photo { width: 100%; max-width: 340px; }
+  .hero__photo img { width: 100%; height: auto; aspect-ratio: 374 / 500; }
+  .cat-note, .decor-loop { display: none; }
+
+  /* факты: сетка в две колонки, без разделителей */
+  .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; max-width: 640px; }
+  .facts__divider { display: none; }
+
+  .section > .lore__body { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .lore__pic { width: 100%; max-width: 360px; }
+
+  /* кот в синем футере — в правый верхний угол экрана */
+  .blue-end__cat { left: calc(50vw + 720px - 230px); top: 32px; width: 200px; }
+  .blue-end { padding-top: 168px; }
+  .blue-end--compact { padding-top: 160px; }
+  .blue-end--compact .blue-end__cat { top: 24px; }
+}
+
+/* ---------- Телефон (до 767) ---------- */
+@media (max-width: 767px) {
+  :root { --pad: 20px; --section-top: 72px; }
+  body { font-size: 16px; }
+
+  .t-display { font-size: clamp(24px, 8.2vw, 40px); line-height: 1.1; overflow-wrap: break-word; }
+  .t-h2      { font-size: clamp(26px, 7.2vw, 30px); }
+  .t-h3      { font-size: 20px; }
+  .t-h4      { font-size: 18px; }
+  .t-lead    { font-size: 17px; }
+  .t-body    { font-size: 16px; }
+  .t-body-s  { font-size: 15px; }
+  .t-number  { font-size: 26px; }
+  .fact__value { font-size: 20px; }
+
+  .section > .container { gap: 40px; }
+  .row { gap: 16px; }
+  .cols-2, .cols-3, .cols-4 { grid-template-columns: minmax(0, 1fr); row-gap: 16px; }
+  .cols-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
+  .row.cols-3 > .case-card:last-child:nth-child(odd),
+  .row.cols-3 > .info-card:last-child:nth-child(odd) { grid-column: auto; }
+  .row[style*="gap"] { gap: 16px !important; }
+  .row[style*="grid-template-columns"] { grid-template-columns: minmax(0, 1fr) !important; row-gap: 32px !important; }
+  .row[style*="grid-template-columns"] > :first-child { grid-column: auto; }
+  .grid-states .row, .row:has(> .figure) { row-gap: 32px; }
+  .split { gap: 32px; }
+  .features { gap: 24px; }
+  .feature { padding-top: 20px; gap: 8px; }
+  .lead-text { gap: 1em; }
+
+  .info-card, .insight { padding: 24px; }
+  .step { padding: 24px; gap: 12px; }
+  .case-card__info { padding: 20px 20px 24px; }
+  .shot--phone { max-width: 320px; }
+
+  /* шапка */
+  .header { height: 64px; padding: 12px var(--pad); }
+  .nav { gap: 4px; }
+  .nav__item { padding: 8px 12px; font-size: 15px; }
+
+  .btn { padding: 16px 24px; }
+
+  .facts { gap: 20px 16px; }
+  .fact__caption { font-size: 13px; }
+
+  /* главная */
+  .hero__body { padding-top: 24px; padding-bottom: 56px; gap: 40px; }
+  .hero__intro { gap: 40px; }
+  .hero__heading { gap: 32px; }
+  .hero__underline { top: calc(100% + 2px); height: 16px; }
+  .hero__actions { flex-wrap: wrap; gap: 24px 32px; }
+  .hero__photo { max-width: 300px; }
+  .lore__text { gap: 40px; }
+  .lore__pic { max-width: 300px; }
+  .about-lead, .lore .lead-text { gap: 1.2em; }
+  .lore .lead-text br { display: none; }
+
+  /* обложка кейса */
+  .cover__content { gap: 24px; padding-top: 16px; padding-bottom: 40px; }
+  .cover__heading { gap: 20px; }
+  .tag { padding: 5px 12px; font-size: 13px; }
+
+  /* синий финал */
+  .blue-end { padding-top: 128px; padding-bottom: 40px; margin-top: var(--section-top); }
+  .blue-end--compact { padding-top: 124px; margin-top: 0; }
+  .blue-end > .container { gap: 28px; }
+  .blue-end__cat { left: calc(50vw + 720px - 156px); top: 24px; width: 140px; }
+  .blue-end--compact .blue-end__cat { top: 20px; }
+  .footer { flex-direction: column; align-items: flex-start; gap: 24px; margin-top: 32px; padding-top: 28px; }
+  .tg__link { gap: 12px; }
+  .scribble { opacity: 0.35; }
+}
+
+/* ---------- Увеличение скриншотов по нажатию (планшет и телефон) ---------- */
+@media (max-width: 1023px) {
+  img.shot, .cover__image img { cursor: zoom-in; }
+}
+.zoom-lock, .zoom-lock body { overflow: hidden; }
+.zoom {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  background: rgba(10, 14, 24, 0.97);
+  opacity: 0;
+  transition: opacity 200ms var(--ease-out);
+}
+.zoom.is-open { opacity: 1; }
+.zoom__scroll {
+  flex: 1;
+  display: flex;
+  overflow: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.zoom__img {
+  margin: auto;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 120px);
+  max-height: calc(100dvh - 120px);
+  width: auto;
+  height: auto;
+  border-radius: 12px;
+  cursor: zoom-in;
+}
+.zoom.is-big .zoom__img { max-width: none; max-height: none; border-radius: 0; cursor: zoom-out; }
+.zoom__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  cursor: pointer;
+}
+.zoom__close svg { width: 22px; height: 22px; }
+.zoom__hint {
+  padding: 12px 20px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+}
+@media (prefers-reduced-motion: reduce) { .zoom { transition: none; } }
+
+/* ---------- Самые узкие телефоны (320–359) ---------- */
+@media (max-width: 359px) {
+  .t-display { font-size: 23px; }
+  .t-h2 { font-size: 24px; }
 }
 
 /* ---------- 404 ---------- */
